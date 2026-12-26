@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dreamvalley1.twa",
+        "sha256_cert_fingerprints": ["7F:01:2F:FD:C7:8E:CD:EE:D6:61:F3:0F:51:4E:10:D0:EA:A4:BF:3E:0E:D7:DE:D9:0B:1B:6B:74:36:4E:81:CD"]
+      }
+    }]
